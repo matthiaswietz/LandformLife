@@ -1,6 +1,6 @@
 # Benthic biodiversity hotspots in the Weddell Sea
 
-This repo contains the analytical workflow from "Benthic biodiversity hotspots in the Weddell Sea: Bridging geomorphology, biogeography, and oceanography across scales".   
+This repo contains the analytical workflow from "Benthic biodiversity hotspots in the Weddell Sea follows geomorphology and oceanography".   
 
 Here, we study the connection between benthic biology, seafloor terrain, and hydrography on the steep flank of the Antarctic Powell Basin, from local to regional scales. 
 
